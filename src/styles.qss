@@ -1,0 +1,287 @@
+/* ===== Fluent Design + Frosted Glass 玻璃毛玻璃設計主題 ===== */
+
+* {
+    font-family: "Noto Sans TC", "Noto Sans CJK TC", "Microsoft JhengHei UI";
+    color: #ffffff;
+    background-color: transparent;
+}
+
+QMainWindow, QDialog {
+    background: transparent;
+}
+
+/* 主容器和面板 - 深色毛玻璃效果 */
+QFrame#sidebar {
+    background: rgba(20, 24, 32, 230);
+    border: 1px solid rgba(255, 255, 255, 18);
+    border-radius: 16px;
+    padding: 12px;
+}
+
+QFrame#panel {
+    background: rgba(28, 32, 42, 220);
+    border: 1px solid rgba(255, 255, 255, 16);
+    border-radius: 16px;
+    padding: 16px;
+}
+
+QFrame#card {
+    background: rgba(35, 39, 51, 200);
+    border: 1px solid rgba(255, 255, 255, 20);
+    border-radius: 14px;
+    padding: 12px;
+}
+
+QFrame#card:hover {
+    background: rgba(45, 50, 65, 220);
+    border: 1px solid rgba(79, 140, 255, 40);
+}
+
+/* 標題和文本 */
+QLabel#title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+QLabel#muted {
+    color: rgba(200, 210, 230, 140);
+    font-size: 12px;
+}
+
+QLabel {
+    color: #ffffff;
+    background-color: transparent;
+}
+
+/* 按鈕 - Fluent 設計 */
+QPushButton, QToolButton {
+    background: rgba(255, 255, 255, 12);
+    border: 1px solid rgba(255, 255, 255, 20);
+    border-radius: 8px;
+    padding: 10px 16px;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+QPushButton:hover, QToolButton:hover {
+    background: rgba(255, 255, 255, 24);
+    border: 1px solid rgba(255, 255, 255, 35);
+}
+
+QPushButton:pressed, QToolButton:pressed {
+    background: rgba(255, 255, 255, 16);
+    border: 1px solid rgba(255, 255, 255, 25);
+}
+
+QPushButton:disabled {
+    color: rgba(255, 255, 255, 50);
+    background: rgba(255, 255, 255, 6);
+}
+
+/* 主要按鈕 - 藍色 Accent */
+QPushButton#primary {
+    background: rgba(79, 140, 255, 100);
+    border: 1px solid rgba(79, 140, 255, 60);
+    color: #ffffff;
+}
+
+QPushButton#primary:hover {
+    background: rgba(79, 140, 255, 140);
+    border: 1px solid rgba(79, 140, 255, 100);
+}
+
+QPushButton#primary:pressed {
+    background: rgba(79, 140, 255, 80);
+}
+
+/* 輸入框 - Fluent 風格 */
+QLineEdit, QSpinBox, QComboBox, QTextEdit {
+    background: rgba(0, 0, 0, 50);
+    border: 1px solid rgba(255, 255, 255, 20);
+    border-radius: 8px;
+    padding: 10px 12px;
+    color: #ffffff;
+    selection-background-color: rgba(79, 140, 255, 80);
+}
+
+QLineEdit:focus, QSpinBox:focus, QComboBox:focus, QTextEdit:focus {
+    border: 2px solid rgba(79, 140, 255, 80);
+    background: rgba(20, 30, 60, 70);
+    padding: 9px 11px;
+}
+
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 28px;
+    border-left: 1px solid rgba(255, 255, 255, 18);
+    background: rgba(255, 255, 255, 8);
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+QComboBox::down-arrow {
+    image: none;
+    width: 0px;
+    height: 0px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 7px solid rgba(255, 255, 255, 220);
+    margin-right: 10px;
+}
+
+QComboBox QAbstractItemView {
+    background: rgba(18, 22, 30, 220);
+    border: 1px solid rgba(255, 255, 255, 16);
+    border-radius: 10px;
+    selection-background-color: rgba(79, 140, 255, 90);
+    selection-color: #ffffff;
+    color: #ffffff;
+    outline: none;
+}
+
+QLineEdit::placeholder {
+    color: rgba(255, 255, 255, 50);
+}
+
+/* 檢查框 */
+QCheckBox {
+    color: #ffffff;
+    spacing: 8px;
+}
+
+QCheckBox::indicator {
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
+    border: 1px solid rgba(255, 255, 255, 30);
+    background: rgba(255, 255, 255, 8);
+}
+
+QCheckBox::indicator:hover {
+    background: rgba(255, 255, 255, 16);
+    border: 1px solid rgba(255, 255, 255, 40);
+}
+
+QCheckBox::indicator:checked {
+    background: rgba(79, 140, 255, 100);
+    border: 1px solid rgba(79, 140, 255, 80);
+}
+
+/* 列表和樹形控件 */
+QListWidget {
+    background: transparent;
+    border: 0px;
+    outline: 0px;
+}
+
+QListWidget::item {
+    padding: 12px 10px;
+    border-radius: 8px;
+    margin: 2px 4px;
+}
+
+QListWidget::item:hover {
+    background: rgba(255, 255, 255, 12);
+}
+
+QListWidget::item:selected {
+    background: rgba(79, 140, 255, 70);
+    border: 1px solid rgba(79, 140, 255, 50);
+}
+
+QTreeWidget {
+    background: transparent;
+    border: 0px;
+    outline: 0px;
+}
+
+QTreeWidget::item {
+    padding: 6px 8px;
+    border-radius: 6px;
+}
+
+QTreeWidget::item:hover {
+    background: rgba(255, 255, 255, 10);
+}
+
+QTreeWidget::item:selected {
+    background: rgba(79, 140, 255, 80);
+}
+
+/* 進度條 - Fluent 設計 */
+QProgressBar {
+    background: rgba(255, 255, 255, 12);
+    border: 0px;
+    border-radius: 6px;
+    height: 10px;
+    margin: 2px;
+}
+
+QProgressBar::chunk {
+    background: rgba(79, 140, 255, 120);
+    border-radius: 6px;
+}
+
+/* 滾動條 */
+QScrollBar:vertical {
+    background: transparent;
+    width: 10px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background: rgba(255, 255, 255, 25);
+    border-radius: 5px;
+    min-height: 20px;
+    margin: 0px 2px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: rgba(255, 255, 255, 35);
+}
+
+QScrollBar::sub-line:vertical, QScrollBar::add-line:vertical {
+    height: 0px;
+}
+
+QScrollBar:horizontal {
+    background: transparent;
+    height: 10px;
+    margin: 0px;
+}
+
+QScrollBar::handle:horizontal {
+    background: rgba(255, 255, 255, 25);
+    border-radius: 5px;
+    min-width: 20px;
+    margin: 2px 0px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background: rgba(255, 255, 255, 35);
+}
+
+QScrollBar::sub-line:horizontal, QScrollBar::add-line:horizontal {
+    width: 0px;
+}
+
+/* 菜單 - Fluent 玻璃效果 */
+QMenu {
+    background: rgba(28, 32, 42, 240);
+    border: 1px solid rgba(255, 255, 255, 20);
+    border-radius: 8px;
+    padding: 4px 0px;
+}
+
+QMenu::item:selected {
+    background: rgba(79, 140, 255, 80);
+    border-radius: 4px;
+}
+
+QMenu::separator {
+    height: 1px;
+    background: rgba(255, 255, 255, 15);
+    margin: 4px 8px;
+}
